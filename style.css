@@ -190,12 +190,15 @@ html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockq
 article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section  {
   display: block;
 }
-
+/*
 body  {
   line-height: 1;
   background-image: url(bg.jpg);
   background-size: cover;
-}
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-position: center;
+}*/
 
 ol, ul  {
   list-style: none;
@@ -243,6 +246,18 @@ appearance: none }
   box-sizing: border-box;
 }
 
+:root  {
+  --background-height: 100vh;
+  --site-language-alignment: left;
+  --site-language-direction: ltr;
+  --site-language-flex-alignment: flex-start;
+  --site-language-indent-left: 1;
+  --site-language-indent-right: 0;
+  --site-language-margin-left: 0;
+  --site-language-margin-right: auto;
+  --viewport-height: 100vh;
+}
+
 body  {
   line-height: 1.0;
   min-height: var(--viewport-height);
@@ -264,22 +279,10 @@ body::before  {
   transform: scale(1);
   width: 100vw;
   z-index: 0;
-  background-image: linear-gradient(190deg, transparent 0%, rgba(0, 0, 0, 0.631) 100%), url('assets/images/bg.jpg?v=4061251f');
+  background-image: linear-gradient(190deg, transparent 0%, rgba(0, 0, 0, 0.631) 100%), url('bg.jpg');
   background-position: 0% 0%, bottom;
   background-repeat: repeat, no-repeat;
   background-size: cover, cover;
-}
-
-:root  {
-  --background-height: 100vh;
-  --site-language-alignment: left;
-  --site-language-direction: ltr;
-  --site-language-flex-alignment: flex-start;
-  --site-language-indent-left: 1;
-  --site-language-indent-right: 0;
-  --site-language-margin-left: 0;
-  --site-language-margin-right: auto;
-  --viewport-height: 100vh;
 }
 
 html  {
@@ -666,7 +669,16 @@ body.is-instant::after  {
 }
 
 .buttons-component.instance-2>li>a.n01:hover  {
-  background-color: #FF2576 !important;
+  background: 
+    radial-gradient(
+      circle farthest-corner at 28% 100%,
+      #fcdf8f 0%,
+      #fbd377 10%,
+      #fa8e37 22%,
+      #f73344 35%,
+      transparent 65%
+    ),
+    linear-gradient(145deg, #3051f1 10%, #c92bb7 70%) !important;
 }
 
 .buttons-component.instance-2>li>a.n02:hover  {
@@ -1524,3 +1536,4 @@ body.is-instant::after  {
   }
 
 }
+
