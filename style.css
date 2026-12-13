@@ -279,7 +279,7 @@ body::before  {
   transform: scale(1);
   width: 100vw;
   z-index: 0;
-  background-image: linear-gradient(190deg, transparent 0%, rgba(0, 0, 0, 0.631) 100%), url('bg.jpg');
+  background-image: linear-gradient(190deg, transparent 0%, rgba(0, 0, 0, 0.631) 100%), url('./img/bg.jpg');
   background-position: 0% 0%, bottom;
   background-repeat: repeat, no-repeat;
   background-size: cover, cover;
@@ -668,19 +668,6 @@ body.is-instant::after  {
   background-color: rgba(255, 255, 255, 0.231) !important;
 }
 
-.buttons-component.instance-2>li>a.n01:hover  {
-  background: 
-    radial-gradient(
-      circle farthest-corner at 28% 100%,
-      #fcdf8f 0%,
-      #fbd377 10%,
-      #fa8e37 22%,
-      #f73344 35%,
-      transparent 65%
-    ),
-    linear-gradient(145deg, #3051f1 10%, #c92bb7 70%) !important;
-}
-
 .buttons-component.instance-2>li>a.n02:hover  {
   background-color: #FF5500 !important;
 }
@@ -747,29 +734,40 @@ body.is-instant::after  {
   background-color: rgba(255, 255, 255, 0.231) !important;
 }
 
-.buttons-component.instance-1>li>a.n01:hover  {
-  background-color: #000000 !important;
-}
 
-.buttons-component.instance-1>li>a.n02:hover  {
-  background-color: #3A76F0 !important;
+#n-email:hover 			{}
+#n-signal:hover 		{background-color: #3A76F0 !important}
+#n-element:hover 		{background-color: #0DBD8B !important}
+#n-whatsapp:hover 		{background-color: #25D366 !important}
+#n-telegram:hover 		{background-color: #27A7E7 !important}
+#n-discord:hover 		{background-color: #5865F2 !important}
+#n-inaturalist:hover 	{background-color: #74AC00 !important}
+#n-osm:hover 			{background-color: #7EBC6F !important}
+#n-tumblr:hover 		{background-color: #001935 !important}
+#n-twitter:hover 		{background-color: #272C30 !important}
+#n-bluesky:hover 		{background-color: #006AFF !important}
+#n-mastodon:hover 		{background:	   linear-gradient(to bottom, #6565FE 0%, #5034CB 100%) !important}
+#n-pixelfed:hover 		{background-color: #000000 !important} /* a meliorer */
+#n-deezer:hover 		{background-color: #A237FF !important}
+#n-twitch:hover 		{background-color: #9146FF !important}
+#n-reddit:hover 		{background-color: #FF4500 !important}
+#n-instagram:hover {
+  background: 
+    radial-gradient(
+      circle farthest-corner at 28% 100%,
+      #fcdf8f 0%,
+      #fbd377 10%,
+      #fa8e37 22%,
+      #f73344 35%,
+      transparent 65%
+    ),
+    linear-gradient(145deg, #3051f1 10%, #c92bb7 70%) !important;
 }
+#n-soundcloud:hover 	{background-color: #FF5500 !important}
+#n-github:hover			{background-color: #24292E !important}
 
-.buttons-component.instance-1>li>a.n03:hover  {
-  background-color: #0DBD8B !important;
-}
 
-.buttons-component.instance-1>li>a.n04:hover  {
-  background-color: #25D366 !important;
-}
 
-.buttons-component.instance-1>li>a.n05:hover  {
-  background-color: #27A7E7 !important;
-}
-
-.buttons-component.instance-1>li>a.n06:hover  {
-  background-color: #5865F2 !important;
-}
 
 .container-component  {
   position: relative;
